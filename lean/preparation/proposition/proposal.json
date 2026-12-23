@@ -1,0 +1,77 @@
+{
+  "clauses": [
+    {
+      "excerpt": "if Pred3, NSIT(1)3, NSIT(2)3, and NSIT(1)23 hold, then",
+      "id": "threeTimePredictabilityForcesMiddleNSIT",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ (P : Bool × Bool × Bool → ℝ) (p13 p23 : Bool × Bool → ℝ)\n    (p1 p3 : Bool → ℝ),\n    validOutcomeDistribution P → validOutcomeDistribution p13 →\n    perfectlyPredictable P →\n    (∀ a, (∑ b : Bool, ∑ c : Bool, P (a,b,c))=p1 a) →\n    (∀ a, (∑ c : Bool, p13 (a,c))=p1 a) →\n    (∀ c, (∑ b : Bool, p23 (b,c))=p3 c) →\n    (∀ b c, (∑ a : Bool, P (a,b,c))=p23 (b,c)) →\n    (∀ c, (∑ a : Bool, p13 (a,c))=p3 c) →\n    ∀ a c, (∑ b : Bool, P (a,b,c))=p13 (a,c)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-a38ba0459dcef5bf60d89d3d8ff8ce6a5b7e0ecb",
+  "reading": {
+    "en": {
+      "contribution": "Independent Lean proof of the exact finite probability statement.",
+      "credit": "Carli, Melegari and Solinas state and prove Lemma III.1, extending the two-time reasoning of Mal, Banik and Choudhary. The independent Lean proof uses normalized probability mass and deterministic marginals, without introducing conditional probabilities on events of probability zero.",
+      "motivation": "A certain full string gives deterministic first and third outcomes. The induction and NSIT equalities force those same deterministic marginals on the first-and-third table. Nonnegativity then forces this two-time joint table to equal the marginalized full distribution.",
+      "statement": "Let the full three-time distribution be normalized, nonnegative and perfectly predictable. Assume induction for the first outcome and the three marginal consistency conditions A, B and D of the paper. Then marginalizing the full distribution over the middle outcome gives exactly the first-and-third outcome distribution measured with the middle measurement omitted.",
+      "title": "Perfect three-time predictability forces the omitted-middle NSIT condition"
+    },
+    "zh": {
+      "contribution": "独立提供精确 Lean 命题与证明。",
+      "credit": "保留原文及其引用的先前成果。",
+      "motivation": "核验原文的概率论结论。",
+      "statement": "设完整三时刻分布非负归一且完全可预测。假设首个结果满足归纳原则，并满足原文三个边缘一致条件 A、B、D，则完整分布对中间结果求边缘后恰等于省略中间测量时第一和第三结果的分布。",
+      "title": "完全三时刻可预测性推出省略中间测量的 NSIT 条件"
+    }
+  },
+  "repository": "lean4human/L4H-20261223-070738-390B-ThreeTimePredictabilityForcesMiddleNSIT",
+  "review_scope": {
+    "boundary_cases": "All binary outcomes and zero-probability events are included, and no conditional-probability division is required.",
+    "correspondence": {
+      "conclusion": "Let the full three-time distribution be normalized, nonnegative and perfectly predictable. Assume induction for the first outcome and the three marginal consistency conditions A, B and D of the paper. Then marginalizing the full distribution over the middle outcome gives exactly the first-and-third outcome distribution measured with the middle measurement omitted.",
+      "correspondence": "Each supplied equality is one of the explicitly stated induction or NSIT conditions. The conclusion is the exact omitted-middle NSIT equality from Equation 6, checked for each pair of outcomes. Perfect predictability is expressed as the full table having zero or one entries.",
+      "definitions": "Use arbitrary binary probability tables for the three-measurement protocol and the two protocols using the second and third or first and third measurements. The first-outcome marginals of the full and first-and-third tables agree with the same single-time distribution. Condition A equates the second-and-third table third marginal with the third single-time distribution. Condition B equates the full table second-and-third marginal with that table. Condition D equates the first-and-third table third marginal with the third single-time distribution.",
+      "hypotheses": "Use arbitrary binary probability tables for the three-measurement protocol and the two protocols using the second and third or first and third measurements. The first-outcome marginals of the full and first-and-third tables agree with the same single-time distribution. Condition A equates the second-and-third table third marginal with the third single-time distribution. Condition B equates the full table second-and-third marginal with that table. Condition D equates the first-and-third table third marginal with the third single-time distribution.",
+      "reviewer": "site-review-UCcrM3Kt_RMqK4CYwpf9oKTzUxQxWkaJr_Yr0vPpzyk",
+      "scope": "Pages 4–5, Section III.C, Lemma III.1 and Equation 13",
+      "source_statement": "Let the full three-time distribution be normalized, nonnegative and perfectly predictable. Assume induction for the first outcome and the three marginal consistency conditions A, B and D of the paper. Then marginalizing the full distribution over the middle outcome gives exactly the first-and-third outcome distribution measured with the middle measurement omitted."
+    },
+    "dependencies": "Finite sums of real nonnegative probabilities, elementary algebra, and binary outcomes in Mathlib.",
+    "domains": "Use arbitrary binary probability tables for the three-measurement protocol and the two protocols using the second and third or first and third measurements. The first-outcome marginals of the full and first-and-third tables agree with the same single-time distribution. Condition A equates the second-and-third table third marginal with the third single-time distribution. Condition B equates the full table second-and-third marginal with that table. Condition D equates the first-and-third table third marginal with the third single-time distribution.",
+    "nonvacuity": "Consistent tables obtained by marginalizing a probability mass concentrated on a fixed full string satisfy all requirements.",
+    "preparer": "site-publication-a38ba0459dcef5bf60d89d3d8ff8ce6a5b7e0ecb",
+    "reviewer": "site-review-UCcrM3Kt_RMqK4CYwpf9oKTzUxQxWkaJr_Yr0vPpzyk",
+    "source_sha256": "b2215aaef4a079ce4f9e4f77709809415c1e3bbd83a363e3b040644cf5a92253",
+    "target_digest": "e2b8eae933740e90037f345a849280a927dbaef7cdfe68179bb3d51d3c099c11"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Francesco Carli",
+      "Dario Melegari",
+      "Paolo Solinas"
+    ],
+    "locator": "Pages 4–5, Section III.C, Lemma III.1 and Equation 13",
+    "path": "README.md",
+    "prior_credit": "Carli, Melegari and Solinas state and prove Lemma III.1, extending the two-time reasoning of Mal, Banik and Choudhary. The independent Lean proof uses normalized probability mass and deterministic marginals, without introducing conditional probabilities on events of probability zero.",
+    "revision": "a38ba0459dcef5bf60d89d3d8ff8ce6a5b7e0ecb",
+    "sha256": "b2215aaef4a079ce4f9e4f77709809415c1e3bbd83a363e3b040644cf5a92253"
+  },
+  "source_digest": "b2215aaef4a079ce4f9e4f77709809415c1e3bbd83a363e3b040644cf5a92253",
+  "sources": {
+    "README.md": {
+      "sha256": "b2215aaef4a079ce4f9e4f77709809415c1e3bbd83a363e3b040644cf5a92253"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Algebra.Order.BigOperators.Group.Finset\nimport Mathlib.Data.Fintype.Basic\nimport Mathlib.Data.Fintype.Prod\n\nopen scoped BigOperators\n\ndef validOutcomeDistribution {Ω : Type} [Fintype Ω] (p : Ω → ℝ) : Prop :=\n  (∀ s, 0 ≤ p s) ∧ (∑ s, p s) = 1\n\ndef perfectlyPredictable {Ω : Type} (p : Ω → ℝ) : Prop :=\n  ∀ s, p s = 0 ∨ p s = 1\n\ndef wishpool_target_prop : Prop :=\n  ∀ (P : Bool × Bool × Bool → ℝ) (p13 p23 : Bool × Bool → ℝ)\n    (p1 p3 : Bool → ℝ),\n    validOutcomeDistribution P → validOutcomeDistribution p13 →\n    perfectlyPredictable P →\n    (∀ a, (∑ b : Bool, ∑ c : Bool, P (a,b,c))=p1 a) →\n    (∀ a, (∑ c : Bool, p13 (a,c))=p1 a) →\n    (∀ c, (∑ b : Bool, p23 (b,c))=p3 c) →\n    (∀ b c, (∑ a : Bool, P (a,b,c))=p23 (b,c)) →\n    (∀ c, (∑ a : Bool, p13 (a,c))=p3 c) →\n    ∀ a c, (∑ b : Bool, P (a,b,c))=p13 (a,c)\n",
+    "state": "preparing",
+    "target_digest": "e2b8eae933740e90037f345a849280a927dbaef7cdfe68179bb3d51d3c099c11"
+  },
+  "target_id": "proposition"
+}

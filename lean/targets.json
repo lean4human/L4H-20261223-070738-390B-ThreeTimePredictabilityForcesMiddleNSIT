@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "e2b8eae933740e90037f345a849280a927dbaef7cdfe68179bb3d51d3c099c11",
-      "source": {
-        "revision": "a38ba0459dcef5bf60d89d3d8ff8ce6a5b7e0ecb",
-        "path": "README.md",
-        "sha256": "b2215aaef4a079ce4f9e4f77709809415c1e3bbd83a363e3b040644cf5a92253",
-        "authors": [
-          "Francesco Carli",
-          "Dario Melegari",
-          "Paolo Solinas"
-        ],
-        "locator": "Pages 4–5, Section III.C, Lemma III.1 and Equation 13",
-        "prior_credit": "Carli, Melegari and Solinas state and prove Lemma III.1, extending the two-time reasoning of Mal, Banik and Choudhary. The independent Lean proof uses normalized probability mass and deterministic marginals, without introducing conditional probabilities on events of probability zero."
-      },
       "reading": {
         "en": {
           "statement": "Let the full three-time distribution be normalized, nonnegative and perfectly predictable. Assume induction for the first outcome and the three marginal consistency conditions A, B and D of the paper. Then marginalizing the full distribution over the middle outcome gives exactly the first-and-third outcome distribution measured with the middle measurement omitted.",
@@ -37,7 +23,45 @@
           "title": "完全三时刻可预测性推出省略中间测量的 NSIT 条件",
           "value": "将原文的有限概率表与一致性假设精确形式化，并独立核验证明。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "All binary outcomes and zero-probability events are included, and no conditional-probability division is required.",
+        "correspondence": {
+          "conclusion": "Let the full three-time distribution be normalized, nonnegative and perfectly predictable. Assume induction for the first outcome and the three marginal consistency conditions A, B and D of the paper. Then marginalizing the full distribution over the middle outcome gives exactly the first-and-third outcome distribution measured with the middle measurement omitted.",
+          "correspondence": "Each supplied equality is one of the explicitly stated induction or NSIT conditions. The conclusion is the exact omitted-middle NSIT equality from Equation 6, checked for each pair of outcomes. Perfect predictability is expressed as the full table having zero or one entries.",
+          "definitions": "Use arbitrary binary probability tables for the three-measurement protocol and the two protocols using the second and third or first and third measurements. The first-outcome marginals of the full and first-and-third tables agree with the same single-time distribution. Condition A equates the second-and-third table third marginal with the third single-time distribution. Condition B equates the full table second-and-third marginal with that table. Condition D equates the first-and-third table third marginal with the third single-time distribution.",
+          "hypotheses": "Use arbitrary binary probability tables for the three-measurement protocol and the two protocols using the second and third or first and third measurements. The first-outcome marginals of the full and first-and-third tables agree with the same single-time distribution. Condition A equates the second-and-third table third marginal with the third single-time distribution. Condition B equates the full table second-and-third marginal with that table. Condition D equates the first-and-third table third marginal with the third single-time distribution.",
+          "reviewer": "site-review-UCcrM3Kt_RMqK4CYwpf9oKTzUxQxWkaJr_Yr0vPpzyk",
+          "scope": "Pages 4–5, Section III.C, Lemma III.1 and Equation 13",
+          "source_statement": "Let the full three-time distribution be normalized, nonnegative and perfectly predictable. Assume induction for the first outcome and the three marginal consistency conditions A, B and D of the paper. Then marginalizing the full distribution over the middle outcome gives exactly the first-and-third outcome distribution measured with the middle measurement omitted."
+        },
+        "dependencies": "Finite sums of real nonnegative probabilities, elementary algebra, and binary outcomes in Mathlib.",
+        "domains": "Use arbitrary binary probability tables for the three-measurement protocol and the two protocols using the second and third or first and third measurements. The first-outcome marginals of the full and first-and-third tables agree with the same single-time distribution. Condition A equates the second-and-third table third marginal with the third single-time distribution. Condition B equates the full table second-and-third marginal with that table. Condition D equates the first-and-third table third marginal with the third single-time distribution.",
+        "evidence": {
+          "audit_sha256": "15316bc0581b1689b91a8181255170e8cad09a8db6cef9982d5104b7251b87ec",
+          "owner_pull_request": 1,
+          "proposal_sha256": "38b15ba3052cbf482b25d3a780e56872d2994e9d4b7d99a56bef7c5f418bd13d"
+        },
+        "nonvacuity": "Consistent tables obtained by marginalizing a probability mass concentrated on a fixed full string satisfy all requirements.",
+        "preparer": "site-publication-a38ba0459dcef5bf60d89d3d8ff8ce6a5b7e0ecb",
+        "reviewer": "site-review-UCcrM3Kt_RMqK4CYwpf9oKTzUxQxWkaJr_Yr0vPpzyk",
+        "source_sha256": "b2215aaef4a079ce4f9e4f77709809415c1e3bbd83a363e3b040644cf5a92253",
+        "target_digest": "e2b8eae933740e90037f345a849280a927dbaef7cdfe68179bb3d51d3c099c11"
+      },
+      "source": {
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Pages 4–5, Section III.C, Lemma III.1 and Equation 13",
+        "path": "README.md",
+        "prior_credit": "Carli, Melegari and Solinas state and prove Lemma III.1, extending the two-time reasoning of Mal, Banik and Choudhary. The independent Lean proof uses normalized probability mass and deterministic marginals, without introducing conditional probabilities on events of probability zero.",
+        "revision": "a38ba0459dcef5bf60d89d3d8ff8ce6a5b7e0ecb",
+        "sha256": "b2215aaef4a079ce4f9e4f77709809415c1e3bbd83a363e3b040644cf5a92253"
+      },
+      "state": "ready",
+      "target_digest": "e2b8eae933740e90037f345a849280a927dbaef7cdfe68179bb3d51d3c099c11"
     }
   }
 }
