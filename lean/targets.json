@@ -9,5 +9,35 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-070738-390B-ThreeTimePredictabilityForcesMiddleNSIT",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e2b8eae933740e90037f345a849280a927dbaef7cdfe68179bb3d51d3c099c11",
+      "source": {
+        "revision": "a38ba0459dcef5bf60d89d3d8ff8ce6a5b7e0ecb",
+        "path": "README.md",
+        "sha256": "b2215aaef4a079ce4f9e4f77709809415c1e3bbd83a363e3b040644cf5a92253",
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Pages 4–5, Section III.C, Lemma III.1 and Equation 13",
+        "prior_credit": "Carli, Melegari and Solinas state and prove Lemma III.1, extending the two-time reasoning of Mal, Banik and Choudhary. The independent Lean proof uses normalized probability mass and deterministic marginals, without introducing conditional probabilities on events of probability zero."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let the full three-time distribution be normalized, nonnegative and perfectly predictable. Assume induction for the first outcome and the three marginal consistency conditions A, B and D of the paper. Then marginalizing the full distribution over the middle outcome gives exactly the first-and-third outcome distribution measured with the middle measurement omitted.",
+          "title": "Perfect three-time predictability forces the omitted-middle NSIT condition",
+          "value": "A certain full string gives deterministic first and third outcomes. The induction and NSIT equalities force those same deterministic marginals on the first-and-third table. Nonnegativity then forces this two-time joint table to equal the marginalized full distribution."
+        },
+        "zh": {
+          "statement": "设完整三时刻分布非负归一且完全可预测。假设首个结果满足归纳原则，并满足原文三个边缘一致条件 A、B、D，则完整分布对中间结果求边缘后恰等于省略中间测量时第一和第三结果的分布。",
+          "title": "完全三时刻可预测性推出省略中间测量的 NSIT 条件",
+          "value": "将原文的有限概率表与一致性假设精确形式化，并独立核验证明。"
+        }
+      }
+    }
+  }
 }
