@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Outcome pairs of probability zero are covered without conditioning, avoiding the division by a zero probability in the paper's conditional step. All eight possible certain strings are allowed.",
+      "clause": "threeTimePredictabilityForcesMiddleNSIT",
+      "conclusion": "For every first and third outcome, the full table summed over the middle outcome equals the first-and-third table, which is condition C of Equation 6 with the middle measurement omitted.",
+      "definitions": "Validity and perfect predictability are as in the other points. Conditions A, B, C and D are read exactly as in Section III D and Equations 3, 5 and 6, as sums of the relevant table over the discarded outcome.",
+      "dependencies": "Only Mathlib finite sums over binary products and real order are used. The file elaborates with Lean 4.35.0 and the pinned Mathlib without messages.",
+      "hypotheses": "Validity of the full and the first-and-third tables, Pred3, induction for the first outcome in both protocols, and A, B and D. Validity of the other tables is not needed and is not assumed.",
+      "nonvacuity": "Take the point mass at the string plus, minus, plus and define the other tables and laws as its marginals. Every hypothesis holds and the conclusion is a nontrivial equality of tables.",
+      "quantifiers": "Universal over the full three-outcome table, the first-and-third and second-and-third tables and the first and third single-time laws. The conclusion holds for every pair of first and third outcomes, matching the lemma at a fixed triple of settings.",
+      "scope_and_credit": "The clause covers Lemma III.1, and Equation 13 is a step of its proof. Credit goes to Carli, Melegari and Solinas, who state and prove the lemma and note that the proof extends Mal, Banik and Choudhary.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "38b15ba3052cbf482b25d3a780e56872d2994e9d4b7d99a56bef7c5f418bd13d",
+  "repository": "lean4human/L4H-20261223-070738-390B-ThreeTimePredictabilityForcesMiddleNSIT",
+  "reviewer_operation": "site-review-UCcrM3Kt_RMqK4CYwpf9oKTzUxQxWkaJr_Yr0vPpzyk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Lemma III.1 has one implication: Pred3 with D, A and B implies C, using induction for the first outcome. The clause states all these hypotheses at fixed settings and concludes C for every pair of first and third outcomes, which is the complete conclusion of the lemma, so it is covered in full.",
+  "source_digest": "b2215aaef4a079ce4f9e4f77709809415c1e3bbd83a363e3b040644cf5a92253",
+  "target_id": "proposition"
+}
